@@ -1,0 +1,11 @@
+node_modules/
+dist/
+infinite-canvas-portfolio-website/node_modules/
+infinite-canvas-portfolio-website/dist/
+.env
+.env.*
+!.env.example
+*.local
+coverage/
+.vite/
+.DS_Store
